@@ -63,7 +63,7 @@
   .seal::before{
     content:''; position:absolute; inset:8px; border:1px solid var(--blue-dim); border-radius:50%;
   }
-  .seal .num{font-family:'Zen Old Mincho',serif; font-size:46px; font-weight:900; color:var(--blue); line-height:1;}
+  .seal .num{font-family:'Zen Old Mincho',serif; font-size:32px; font-weight:900; color:var(--blue); line-height:1;}
   .seal .lbl{font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.1em; color:var(--purple); text-transform:uppercase; margin-top:4px;}
 
   /* ---------- Section labels ---------- */
@@ -219,7 +219,7 @@ app.innerHTML = `
     <div class="masthead-left">
       <p class="eyebrow">NicholasShain's MyAnimeList Anime Statistics</p>
       <h1>The Watch Ledger</h1>
-      <p class="sub">Data of every anime series catalogued by <a href="https://myanimelist.net/animelist/NicholasShain" target="_blank" rel="noopener noreferrer" style="color:var(--paper); text-decoration:underline; text-underline-offset:2px;">${S.user_name}</a> — ${fmt(S.total_anime)} titles spanning ${Object.keys(S.release_year_distribution)[0]}–${Object.keys(S.release_year_distribution).slice(-1)[0]} in release, watched across ${Object.keys(S.completed_by_year).length} years of activity.</p>
+      <p class="sub">Data of every anime series watched by <a href="https://myanimelist.net/animelist/NicholasShain" target="_blank" rel="noopener noreferrer" style="color:var(--paper); text-decoration:underline; text-underline-offset:2px;">${S.user_name}</a> — ${fmt(S.total_anime)} titles spanning ${Object.keys(S.release_year_distribution)[0]}–${Object.keys(S.release_year_distribution).slice(-1)[0]} in release, watched across ${Object.keys(S.completed_by_year).length} years.</p>
     </div>
     <div class="seal">
       <div class="num">${S.completion_rate}%</div>
